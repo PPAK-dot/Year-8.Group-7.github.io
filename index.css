@@ -1,0 +1,427 @@
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+    scroll-behavior: smooth;
+
+}
+
+::selection {
+
+    background-color: #40916c;
+
+    color: #ffffff;
+
+}
+
+:root {
+
+    --primary-dark-green: #1b4332;
+
+    --accent-mid-green: #2d6a4f;
+
+    --soft-bg: #f5fbf7;
+
+    --transition-smooth: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+
+}
+
+body {
+
+    background-color: var(--soft-bg) !important;
+
+    color: var(--primary-dark-green) !important;
+
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+    overflow-x: hidden;
+
+    padding-top: 56px;
+
+}
+
+.bg-soft-green {
+
+    background-color: #e8f5ed !important;
+
+}
+
+.navbar {
+
+    background: linear-gradient(135deg, var(--primary-dark-green), var(--accent-mid-green)) !important;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+
+    transition: var(--transition-smooth);
+
+}
+
+.navbar .nav-link {
+
+    color: rgba(255, 255, 255, 0.85) !important;
+
+    border-bottom: 2px solid transparent;
+
+    transition: var(--transition-smooth);
+
+}
+
+.navbar .nav-link:hover {
+
+    color: #ffc107 !important;
+
+    border-bottom: 2px solid #ffc107;
+
+    transform: translateY(-1px);
+
+}
+
+.hero-section {
+
+    background: linear-gradient(rgba(27, 67, 50, 0.88), rgba(45, 106, 79, 0.82)),
+
+        url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1200&auto=format&fit=crop') center/cover no-repeat fixed;
+
+}
+
+.hero-card {
+
+    background: rgba(255, 255, 255, 0.06);
+
+    backdrop-filter: blur(8px);
+
+    -webkit-backdrop-filter: blur(8px);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    border-radius: 24px;
+
+}
+
+.animate-fade-in {
+
+    animation: surfaceLoad 0.8s ease-out forwards;
+
+}
+
+@keyframes surfaceLoad {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+section {
+
+    scroll-margin-top: 70px;
+
+}
+
+.hover-lift {
+
+    transition: var(--transition-smooth);
+
+}
+
+.hover-lift:hover {
+
+    transform: translateY(-6px) scale(1.015);
+
+    box-shadow: 0 12px 24px rgba(27, 67, 50, 0.12) !important;
+
+    background-color: #ffffff !important;
+
+}
+
+.table {
+
+    border-collapse: separate;
+
+    border-spacing: 0 4px;
+
+}
+
+.table-hover tbody tr {
+
+    transition: var(--transition-smooth);
+
+}
+
+.table-hover tbody tr:hover {
+
+    background-color: #f0fdf4 !important;
+
+    transform: scale(1.005);
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+
+}
+
+.social-icon-circle {
+
+    width: 42px;
+
+    height: 42px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background-color: rgba(255, 255, 255, 0.1);
+
+    color: #ffffff;
+
+    margin-left: 10px;
+
+    text-decoration: none;
+
+    transition: var(--transition-smooth);
+
+}
+
+.social-icon-circle:hover {
+
+    background-color: #ffc107;
+
+    color: var(--primary-dark-green);
+
+    transform: scale(1.2) rotate(15deg);
+
+}
+
+.form-control:focus {
+
+    border-color: var(--accent-mid-green) !important;
+
+    box-shadow: 0 0 0 0.25rem rgba(45, 106, 79, 0.2) !important;
+
+}
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+    scroll-behavior: smooth;
+
+}
+
+::selection {
+
+    background-color: #40916c;
+
+    color: #ffffff;
+
+}
+
+:root {
+
+    --primary-dark-green: #1b4332;
+
+    --accent-mid-green: #2d6a4f;
+
+    --soft-bg: #f5fbf7;
+
+    --transition-smooth: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+
+}
+
+body {
+
+    background-color: var(--soft-bg) !important;
+
+    color: var(--primary-dark-green) !important;
+
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+    overflow-x: hidden;
+
+    padding-top: 56px;
+
+}
+
+.bg-soft-green {
+
+    background-color: #e8f5ed !important;
+
+}
+
+.navbar {
+
+    background: linear-gradient(135deg, var(--primary-dark-green), var(--accent-mid-green)) !important;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+
+    transition: var(--transition-smooth);
+
+}
+
+.navbar .nav-link {
+
+    color: rgba(255, 255, 255, 0.85) !important;
+
+    border-bottom: 2px solid transparent;
+
+    transition: var(--transition-smooth);
+
+}
+
+.navbar .nav-link:hover {
+
+    color: #ffc107 !important;
+
+    border-bottom: 2px solid #ffc107;
+
+    transform: translateY(-1px);
+
+}
+
+.hero-section {
+
+    background: linear-gradient(rgba(27, 67, 50, 0.88), rgba(45, 106, 79, 0.82)),
+
+        url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1200&auto=format&fit=crop') center/cover no-repeat fixed;
+
+}
+
+.hero-card {
+
+    background: rgba(255, 255, 255, 0.06);
+
+    backdrop-filter: blur(8px);
+
+    -webkit-backdrop-filter: blur(8px);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    border-radius: 24px;
+
+}
+
+.animate-fade-in {
+
+    animation: surfaceLoad 0.8s ease-out forwards;
+
+}
+
+@keyframes surfaceLoad {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+section {
+
+    scroll-margin-top: 70px;
+
+}
+
+.hover-lift {
+
+    transition: var(--transition-smooth);
+
+}
+
+.hover-lift:hover {
+
+    transform: translateY(-6px) scale(1.015);
+
+    box-shadow: 0 12px 24px rgba(27, 67, 50, 0.12) !important;
+
+    background-color: #ffffff !important;
+
+}
+
+.table {
+
+    border-collapse: separate;
+
+    border-spacing: 0 4px;
+
+}
+
+.table-hover tbody tr {
+
+    transition: var(--transition-smooth);
+
+}
+
+.table-hover tbody tr:hover {
+
+    background-color: #f0fdf4 !important;
+
+    transform: scale(1.005);
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+
+}
+
+.social-icon-circle {
+
+    width: 42px;
+
+    height: 42px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background-color: rgba(255, 255, 255, 0.1);
+
+    color: #ffffff;
+
+    margin-left: 10px;
+
+    text-decoration: none;
+
+    transition: var(--transition-smooth);
+
+}
+
+.social-icon-circle:hover {
+
+    background-color: #ffc107;
+
+    color: var(--primary-dark-green);
+
+    transform: scale(1.2) rotate(15deg);
+
+}
+
+.form-control:focus {
+
+    border-color: var(--accent-mid-green) !important;
+
+    box-shadow: 0 0 0 0.25rem rgba(45, 106, 79, 0.2) !important;
+
+}
